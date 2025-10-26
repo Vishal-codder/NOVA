@@ -1,0 +1,93 @@
+.sidebar{
+    z-index: 2;
+    background-color: rgba(26, 26, 46, 0.15); 
+    position: fixed;
+    top:0px;
+    height: 100vh;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+       border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+.navo{
+    display: flex;
+    align-items: center;
+     padding: 10px;
+     gap:7px;
+     cursor: pointer;
+}
+.navo img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.navo h2{
+    color: white;
+    margin-left: 10px;
+}
+.newchat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+     background-color: rgba(75, 143, 226, 0.4); 
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+     transition: background-color 0.3s  ease;      
+      }
+    .newchat:hover {
+    background-color: rgba(93, 139, 190, 0.6);
+    }
+    .search{
+         display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+     transition: background-color 0.3s  ease;
+    }
+    .search:hover {
+    background-color: rgba(93, 139, 190, 0.6);
+    }
+    .bo{
+            display: flex;
+            position: relative;
+        left:-80px;}
+
+    .Recent{
+         display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+     transition: background-color 0.3s  ease;
+    }
+    .Libary,.Projects,.help,.Activity,.Setting{
+         display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin: 10px;
+    color: white;
+     transition: background-color 0.3s  ease;
+    }
+    .Libary:hover ,.Projects:hover,.Recent:hover,.Setting:hover,.help:hover,.Activity:hover,.bo:hover {
+    background-color: rgba(93, 139, 190, 0.6);
+    }
+    @media(max-width:600px){
+    .sidebar{
+        display: none;
+    }
+}

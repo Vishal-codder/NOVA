@@ -1,0 +1,197 @@
+.top_1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 0 20px;
+    left: 250px;
+}
+
+.top_1 h3 {
+    color: white;
+    font-size: 24px;
+    position: relative;
+    left: 1175px;
+    top: 25px;
+}
+
+.rigth {
+    position:fixed;
+    left: 1530px;
+    top: 10px
+}
+
+.rigth img {
+    height: 55px;
+    width: 55px;
+    border-radius: 50%;
+}
+
+.greed {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    top: 50px;
+    left: 340px;
+}
+
+.greed h2 {
+    font-size: 56px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #00d2ff 0%, #3a7bd5 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+
+}
+
+.cards {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    position: relative;
+    top: 80px;
+    left: 360px;
+}
+.card{
+     height: 180px;
+    padding: 15px;
+    background-color: rgba(15, 52, 96, 0.4); ;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card p{
+    color: gray;
+    font-size: 20px;
+}
+ .card .fa-compass{
+    color:grey;
+    position: relative;
+    margin-top:50px;
+    margin-left: 135px;
+    font-size: 30px;
+}
+.card .fa-lightbulb{
+    color:grey;
+    position: relative;
+    margin-top:73px;
+    margin-left: 130px;
+    font-size: 30px;
+} 
+.card .fa-message{
+    color:grey;
+    position: relative;
+    margin-top:49px;
+    margin-left: 130px;
+    font-size: 30px;
+} 
+ .card .fa-file-code{
+    color:grey;
+    position: relative;
+    margin-top:72px;
+    margin-left: 150px;
+    font-size: 30px;
+}
+.card:hover{
+    background-color:  rgba(5, 34, 70, 0.4);;
+ }
+ .footer{
+    position: relative;
+    top: 230px;
+    gap:10px;
+    left: 350px;
+    color: white;
+ }
+ .search_box{
+    display: flex;
+    position: fixed;
+    top:650px;
+    align-items: center;
+    padding: 5px;
+ }
+ .search_box input{
+    height: 55px;
+   width: 940px;
+    border-radius: 40px;
+    border: none;
+    padding: 0 15px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 16px;
+   
+    outline: none;
+ }
+ .search_box .icon_2{
+    position: relative;
+    left: -110px;
+ }
+ .bottom-info{
+    position: fixed;
+    top:720px;
+    margin-left: 30px;
+    margin-top: 5px;
+ }
+ .icon_2 i{
+    font-size: 20px;
+    margin-right: 10px;
+    cursor: pointer;
+ }
+ .result_box{
+    display: flex;
+    flex-direction: column;
+    margin-left: 370px;
+    max-width: 60vw;
+     max-height: 75vh;
+    overflow-y: scroll;
+ }
+  .result_box::-webkit-scrollbar{
+    display: none;
+ }
+ .result-title p{
+    color: white;
+    font-size: 20px;
+    }
+    .result-data p{
+         color: white;
+    font-size: 20px;
+    }
+    .result-title{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+ }
+ .result-title img{
+    max-width: 40px;
+    border-radius: 50%;
+ }
+ .loder{
+   width:100%;
+   display: flex;
+   flex-direction: column;
+   gap:10px;
+ }
+ .loder hr{
+   border-radius: 4px;
+   border: none;
+   width:900px;
+   background-color: #f6f7f8;
+   background: linear-gradient(90deg,#77b0da,#9e9393,#3a81b4);
+   height: 20px;
+   background-size: 850px 50px; 
+   animation: loder 1s infinite linear;
+ }
+  @keyframes loder {
+   from{
+    background-position: -850px 0px;
+   }
+   to{
+   background-position: 850px 0px;
+   }
+ }
